@@ -28,7 +28,7 @@ Users should receive only the permissions necessary to perform their responsibil
 
 ## 3. Practical Investigation
 
-### Step 1 — Inspect Windows Accounts
+### Step 1 Inspect Windows Accounts
 
 Opened the Windows Run dialog using:
 
@@ -40,7 +40,7 @@ Executed:
 
 Inspected the account and group information displayed.
 
-### Step 2 — Check Account Type
+### Step 2 Check Account Type
 
 Navigated to:
 
@@ -52,7 +52,7 @@ No account permissions or system settings were changed.
 
 ## 4. Simulated Help Desk Scenario
 
-**Ticket #1045 — Software Installation Permission Issue**
+**Ticket #1045 Software Installation Permission Issue**
 
 **User report:**
 
